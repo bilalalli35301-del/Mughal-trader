@@ -1,0 +1,6 @@
+{
+  "name": "Bilal AI Trader",
+  "description": "AI-powered Forex & Gold trading assistant with live market prices, interactive candlestick charts, technical indicators, smart risk management, virtual demo trading, and bilingual English/Urdu guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

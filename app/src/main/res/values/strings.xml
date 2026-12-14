@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Bilal AI Trader</string>
+    <string name="notif_channel_signals_name">Trading Signals</string>
+    <string name="notif_channel_signals_desc">Notifications for new BUY and SELL technical signals</string>
+    <string name="notif_channel_alerts_name">Market &amp; Risk Alerts</string>
+    <string name="notif_channel_alerts_desc">Market movement alerts, SL/TP triggers, and daily loss risk warnings</string>
+    <string name="error_market_unavailable">Live market data is currently unavailable. Please check your connection and retry.</string>
+</resources>
